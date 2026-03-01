@@ -1,0 +1,30 @@
+{
+  "name": "test-automation-for-e-commerce-website",
+  "version": "1.0.0",
+  "description": "E2E test automation with Playwright and TypeScript",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:headed:chromium": "npx playwright test --project=chromium --headed",
+    "test:headed:chromium:webkit": "npx playwright test --project=chromium --project=webkit --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "e2e",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  }
+}
