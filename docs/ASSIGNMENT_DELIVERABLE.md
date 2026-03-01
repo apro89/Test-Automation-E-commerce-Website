@@ -4,6 +4,7 @@ This document addresses the assignment requirements:
 
 1. **Demonstrate the test execution** and provide a detailed explanation of the **framework structure**, **test architecture**, and **design patterns** used (sections 1–4 below).
 2. **Document assumptions and limitations** of the framework and tests → see **[ASSUMPTIONS_AND_LIMITATIONS.md](ASSUMPTIONS_AND_LIMITATIONS.md)** for the full list.
+3. **Comprehensive CI/CD pipeline** for seamless execution of existing tests → see **[CI_CD.md](CI_CD.md)** and workflow [`.github/workflows/playwright.yml`](../.github/workflows/playwright.yml).
 
 ---
 

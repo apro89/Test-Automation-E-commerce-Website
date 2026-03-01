@@ -4,15 +4,9 @@ import {
   ProductNames,
   Buttons,
   CartProductDetails,
-  CheckoutComplete,
 } from "../../constants/texts";
-import { Urls } from "../../constants/urls";
-import { checkoutFormData } from "../../data/checkout";
 import type { InventoryPage } from "../../pages/InventoryPage";
 import type { CartPage } from "../../pages/CartPage";
-import type { CheckoutStepOnePage } from "../../pages/CheckoutStepOnePage";
-import type { CheckoutStepTwoPage } from "../../pages/CheckoutStepTwoPage";
-import type { CheckoutCompletePage } from "../../pages/CheckoutCompletePage";
 
 testWithAuth.describe("Add to cart", () => {
   testWithAuth("should add one item to cart and show badge count", async ({

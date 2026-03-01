@@ -86,13 +86,14 @@ Trace, screenshot, and video are kept on failure (`test-results/`).
 - [Framework structure and design patterns](docs/FRAMEWORK.md)
 - [Test scenarios in Cucumber/Gherkin format](docs/SCENARIOS_CUCUMBER.md)
 - [Assumptions and limitations](docs/ASSUMPTIONS_AND_LIMITATIONS.md)
+- [CI/CD pipeline](docs/CI_CD.md)
 
 ## CI/CD
 
-Use env vars for `BASE_URL` and `CI`. Example (GitHub Actions):
+A **GitHub Actions** pipeline runs all tests on every push and pull request to `main`/`master`.
 
-- Install: `npm ci` then `npx playwright install --with-deps chromium webkit`
-- Run: `npx playwright test` with `CI=true`
-- Upload `playwright-report` and `test-results` as artifacts
+- **Workflow:** [`.github/workflows/playwright.yml`](.github/workflows/playwright.yml)
+- **Steps:** Checkout → Node (from `.nvmrc`) → `npm ci` → Install Chromium & WebKit → Run `npx playwright test` with `CI=true` and `BASE_URL`
+- **Artifacts:** Playwright HTML report (every run); test-results (on failure) — download from the Actions tab
 
-See `.env.example` for the variable list.
+See [docs/CI_CD.md](docs/CI_CD.md) for a full description. Override `BASE_URL` via workflow env or repository variables; see `.env.example` for variable list.
